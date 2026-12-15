@@ -8,6 +8,6 @@ jobs:
   policy:
     permissions:
       contents: read
-    uses: keeldock-platform/ci-kit/.github/workflows/ci-policy.yml@74f416ab016bb238991764ab76957001f430bf23
+    uses: keeldock-platform/ci-kit/.github/workflows/ci-policy.yml@fbe814db48808f85d8a292e0d0242808b1ed539b
     with:
-      kit_sha: 74f416ab016bb238991764ab76957001f430bf23
+      kit_sha: fbe814db48808f85d8a292e0d0242808b1ed539b
