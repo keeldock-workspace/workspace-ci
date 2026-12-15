@@ -3,6 +3,7 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/canary-ci.yml': []
     '.github/workflows/pr-lint.yml': []
     '.github/workflows/source-ci.yml': []
 dependencies: {}
