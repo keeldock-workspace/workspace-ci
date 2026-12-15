@@ -52,7 +52,7 @@ jobs:
   validate:
     permissions:
       actions: read
-    uses: keeldock-platform/ci-kit/.github/workflows/validate.yml@74710a558bb5bcdd675f24a41555cef5073779d8
+    uses: keeldock-platform/ci-kit/.github/workflows/validate.yml@88b9bda0e2a8464c438933da75540d8d7d4c9c37
     with:
       concern: ${{ inputs.concern }}
       source_sha: ${{ inputs.source_sha }}
@@ -64,7 +64,7 @@ jobs:
       request_id: ${{ inputs.request_id }}
       kit_api: ${{ inputs.kit_api }}
       request_digest: ${{ inputs.request_digest }}
-      kit_sha: 74710a558bb5bcdd675f24a41555cef5073779d8
+      kit_sha: 88b9bda0e2a8464c438933da75540d8d7d4c9c37
     secrets:
       SOURCE_MAP: ${{ secrets.SOURCE_MAP }}
       SOURCE_READ_01: ${{ secrets.SOURCE_READ_01 }}
